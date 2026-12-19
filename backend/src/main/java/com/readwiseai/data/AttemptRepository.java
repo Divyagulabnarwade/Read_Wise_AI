@@ -1,0 +1,1 @@
+package com.readwiseai.data; import org.springframework.data.jpa.repository.JpaRepository; import com.readwiseai.model.ReadingAttempt; import java.util.List; public interface AttemptRepository extends JpaRepository<ReadingAttempt,Long>{ List<ReadingAttempt> findByStudentIdOrderByCreatedAtDesc(Long id); List<ReadingAttempt> findAllByOrderByCreatedAtDesc(); }

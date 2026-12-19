@@ -1,0 +1,1 @@
+package com.readwiseai.data; import org.springframework.data.jpa.repository.JpaRepository; import com.readwiseai.model.TeacherFeedback; import java.util.List; public interface FeedbackRepository extends JpaRepository<TeacherFeedback,Long>{ List<TeacherFeedback> findByStudentIdOrderByCreatedAtDesc(Long id); }

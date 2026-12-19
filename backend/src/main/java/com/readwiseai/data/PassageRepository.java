@@ -1,0 +1,1 @@
+package com.readwiseai.data; import org.springframework.data.jpa.repository.JpaRepository; import com.readwiseai.model.Passage; import java.util.List; public interface PassageRepository extends JpaRepository<Passage,Long>{ List<Passage> findByLanguageAndAgeBand(String language,String ageBand); }

@@ -1,0 +1,1 @@
+package com.readwiseai.data; import org.springframework.data.jpa.repository.JpaRepository; import com.readwiseai.model.AppUser; import java.util.Optional; public interface UserRepository extends JpaRepository<AppUser,Long>{ Optional<AppUser> findByEmail(String email); }

@@ -1,0 +1,1 @@
+package com.readwiseai.model; public enum Role { STUDENT, TEACHER, PARENT }

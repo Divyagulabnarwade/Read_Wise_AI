@@ -1,0 +1,11 @@
+{
+  "name": "ReadWise AI - Sustainable Reading Coach",
+  "short_name": "ReadWise AI",
+  "description": "A supportive reading practice app with offline saved passages.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f8f7",
+  "theme_color": "#176b59",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
